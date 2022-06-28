@@ -1,8 +1,7 @@
 # Instructions
 
 These instructions were originally created to support the workshop 
-*Pursuing Phone Privacy Protection*, which is going to be presented 
-at the [DEFCON 30](https://defcon.org/) [Crypto and Privacy Village](https://cryptovillage.org).
+*Pursuing Phone Privacy Protection*
 
 ## [Prerequisites](Prerequisites.md)
 
