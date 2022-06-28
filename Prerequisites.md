@@ -8,7 +8,7 @@ Here is a list of items you should have in hand before attending the workshop.
 
 **WARNING!**
 - This is the most important item, as it determines the 
-[operating system](Prerequisites.md#android-operating-system) you will use.
+[operating system](Prerequisites#android-operating-system) you will use.
 - These instructions assume you have an Android phone.
 If you want to use an iPhone, these instructions are not for you.
 - If you have only one phone and you depend on it, do not use this phone. 
@@ -26,7 +26,7 @@ You need a phone that
         - [SIM lock vs booloader lock](https://android.stackexchange.com/questions/44782/unlocked-device-vs-unlocked-bootloader)
 1. Supports the latest release of the operating system of choice. 
 Once again, 
-your choice will determine which [operating system](Prerequisites.md#android-operating-system)
+your choice will determine which [operating system](Prerequisites#android-operating-system)
 and supporting files you will need to download.
 
 <details><summary><b>Phones We Tried</b></summary>
