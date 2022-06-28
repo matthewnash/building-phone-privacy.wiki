@@ -8,7 +8,7 @@ These instructions were originally created to support the workshop
 Things (software/hardware) you should have in hand before trying to set 
 things up.
 
-## Setting up your [work environment](Env.md)
+## Setting up your [work environment](Setup.md)
 
 Preparing the things you gathered in the previous step.
 These steps should be reviewed and performed before the workshop, to ensure 
