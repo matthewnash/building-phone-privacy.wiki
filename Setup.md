@@ -49,17 +49,16 @@
                 ```
         1. Unplug the phone from USB
         1. On the phone, tap \[Volume Up\] or \[Volume Down\] until you see "Power Off", then press \[Power\] to turn the phone off.
-1. Download the operating system you chose to install in your phone
-    1. LineageOS for microG 
+1. Download the operating system you selected to install in your phone and its required support packages. Some combinations of phones/OS require more files than others.
+    1. LineageOS for microG. We are only listing some of the phones we tested.
        - [Motorola Moto G7 (River)](https://download.lineage.microg.org/river/) 
+         1. Download the copy-partitions package (for "A/B slot" devices)
+             - [copy-partitions-20200903_1329.zip](https://androidfilehost.com/?fid=8889791610682929240)
+         1.  Download [Team Win Recovery (TWRP)](https://dl.twrp.me/river/) 
        - [Motorola Nexus 6 (Shamu)](https://download.lineage.microg.org/shamu/) Note that you only have 18.1 available to shamu.
+          - Download [Team Win Recovery (TWRP)](https://dl.twrp.me/shamu/) 
     1. CalyxOS
        - [Non-Verizon](https://calyxos.org/install/verizon/) [Pixel 3](https://calyxos.org/install/) or later phones
-1. Download Team Win Recovery (TWRP) for your phone
-    - [Motorola Moto G7 (River)](https://dl.twrp.me/river/) 
-    - [Motorola Nexus 6 (Shamu)](https://dl.twrp.me/shamu/) 
-1. Download the copy-partitions package (for "A/B slot" devices)
-    - [copy-partitions-20200903_1329.zip](https://androidfilehost.com/?fid=8889791610682929240)
 
 ## END
 If you made it this far, and still have all your fingers, congratulations! You are well-prepared for the workshop.
