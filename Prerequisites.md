@@ -71,7 +71,7 @@ virtual computer instead of in your physical one.
 As a result, cleaning after yourself is much easier.
 1. It makes the instructions more portable; we do not need to worry about
 how to install, say, the required Google packages in Microsoft Windows vs
-OSX.
+MacOS.
 1. Most virtualization solutions allow you to share/transfer files between
 the physical and the virtual computers.
 
