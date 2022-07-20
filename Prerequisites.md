@@ -7,15 +7,10 @@ Here is a list of items you should have in hand before attending the workshop.
 ### Phone
 
 **WARNING!**
-- This is the most important item, as it determines the 
-[operating system](Prerequisites#android-operating-system) you will use.
-- These instructions assume you have an Android phone.
-If you want to use an iPhone, these instructions are not for you.
-- If you have only one phone and you depend on it, do not use this phone. 
-It may be bricked in the process.
-Get a spare phone.
--  Backup the phone first if you have anything important, like your
-kid's birthday party pictures and videos.
+- This is the most important item, as it determines the [operating system](Prerequisites#android-operating-system) you will use.
+- These instructions assume you have an Android phone. If you want to use an iPhone, these instructions are not for you.
+- If you have only one phone and you depend on it, do not use this phone. It may be bricked in the process. Get a spare phone.
+-  Backup the phone first if you have anything important, like your kid's birthday party pictures and videos.
      
 You need a phone that 
 1. Does **not** have a **carrier locked** bootloader.
@@ -24,17 +19,17 @@ You need a phone that
     - **SEE ALSO**
         - [Can I unlock a carrier locked bootloader (T-Mobile) by using the pixel factory flash](https://forum.xda-developers.com/t/can-i-unlock-a-carrier-locked-bootloader-t-mobile-by-using-the-pixel-factory-flash.4043477/), which also talks about the differences between T-Mobile and Verizon regarding bootloader locks.
         - [SIM lock vs booloader lock](https://android.stackexchange.com/questions/44782/unlocked-device-vs-unlocked-bootloader)
-1. Supports the latest release of the operating system of choice. 
-Once again, 
-your choice will determine which [operating system](Prerequisites#android-operating-system)
-and supporting files you will need to download.
+1. Supports the latest release of the operating system of choice. Once again, your choice will determine which [operating system](Prerequisites#android-operating-system) and supporting files you will need to download.
 
-<details><summary><b>Phones We Tried</b></summary>
+<details>
+<summary>
+<b>Phones We Tried</b>
+</summary>
 <p>
-We picked phones representing higher and lower ends. The fact that both are Motorola brand is completely coincidental; we first had the G7 and then looked for the cheapest phone we could get that was supported by LineageOS 18.1.
+We picked phones representing higher and lower ends.
 <ul>
-<li> <a href ="https://wiki.lineageos.org/devices/river/"><b>*Motorola Moto G7 (River)</b></a> - This is a mid-tier 2019 phone with some fancy features, that can still be found new in box.
-<li> <a href ="https://wiki.lineageos.org/devices/shamu/"><b>Motorola Nexus 6 (Shamu)</b></a> - This is a 2014 phone that was reasonably inexpensive in the used market (carrier/SIM unlocked on eBay for $60).
+<li> <a href ="https://wiki.lineageos.org/devices/sunfish/"><b>Google Pixel 4a (Sunfish)</b></a> - This "lower-cost" premium 2020 phone has flagship features, and is currently support by the manufacturer.
+<li> <a href ="https://wiki.lineageos.org/devices/river/"><b>Motorola Moto G7 (River)</b></a> - This mid-tier 2019 phone has some fancy features, *can* still be found new in box, and is still supported by LineageOS.
 </ul>
 </p>
 </details>
@@ -43,81 +38,55 @@ We picked phones representing higher and lower ends. The fact that both are Moto
 ### Computer
 
 - You will need a computer, computer-looking thing, or virtual machine (VM). We recommend using a VM, to avoid making changes to your host OS.
-
-- For the sake of this wiki, we are going to assume you are using a laptop. 
-Note that is not required -- one of us actually uses a VM server -- 
-but it is easier to bring a laptop to the workshop than a server. With that 
-said, if you lug one in, we will welcome you.
+- For the sake of this wiki, we are going to assume you are using a laptop. Note that is not required -- one of us actually uses a VM server -- but it is easier to bring a laptop to the workshop than a server. With that said, if you lug one in, we will welcome you.
 
 ### USB Data Cable
 
-You need a cable to connect the phone to your laptop.
-Yes, we are calling it out because some USB cables can only be used to charge 
-somewhere you are not sure they may be trying to hack into your 
-phone though the USB port (think DEFCON or your average hotel/airport).
+You need a cable to connect the phone to your laptop. Yes, we are calling it out because some USB cables can only be used to charge. This may be useful if you are plugging into a USB port that may try to hack your phone through the USB port (imagine a "free power" booth at DEFCON). For our purposes, you need a cable that will allow data.
+
+
 
 ## Software
 
 ### Virtualization of some sort
 
-Technically you do not need some kind of virtualization 
-to run the software
-required to install and configure the OS and any additional packages in your
-phone, but we do recommend it as 
+Technically, you do not need virtualization to run the software required to install and configure the OS and any additional packages in your phone, but we do recommend it as: 
 
-1. It makes the installation cleaner: the software, besides the virtualization
-one, is installed in the 
-virtual computer instead of in your physical one.
-As a result, cleaning after yourself is much easier.
-1. It makes the instructions more portable; we do not need to worry about
-how to install, say, the required Google packages in Microsoft Windows vs
-MacOS.
-1. Most virtualization solutions allow you to share/transfer files between
-the physical and the virtual computers.
+1. It makes the installation "cleaner" - all software, aside from that used for virtualization, is installed in the virtual computer instead of your physical one. As a result, cleaning up afterward is much easier.
+1. It makes the instructions more portable; we do not need to worry about how to install, say, the required tools and drivers in Microsoft Windows vs MacOS.
+1. Most virtualization solutions allow you to share/transfer files between the physical and the virtual computers.
 
-
-We recommend running a
-[hypervisor](https://en.wikipedia.org/wiki/Hypervisor),
-specifically [VirtualBox](https://www.virtualbox.org/) since it runs on Linux, 
-Mac, and Windows.
-By "*recommend*" we mean it is the one we will be providing instructions.
-You are welcome to use whatever you want as long as
+We recommend running a [hypervisor](https://en.wikipedia.org/wiki/Hypervisor), specifically [VirtualBox](https://www.virtualbox.org/) since it is free and easily runs on Linux, Mac, and Windows. By "*recommend*", we mean it is the one we will be providing instructions for. You are welcome to use whatever you want as long as:
 
 1. It works with your laptop.
 1. It can run a Linux virtual machine (VM).
-1. It allows you to pass your laptop's USB port through the VM.
+1. It allows you to pass your laptop's USB port through to the VM.
 
 
 ### Linux distribution
 
-You need a current Linux distro install media to use in the VM you 
-will create.
-We recommend the latest Xubuntu -- a "lightweight" Ubuntu Linux based desktop OS -- long term (LTS) release, which as of this 
-writing is 22.04 LTS (Jammy jellyfish).  
+You need a Linux distro install media image (ISO) to install on the VM you will create. For the sake of speed and user-friendliness, we recommend the latest Xubuntu -- a "lightweight" Ubuntu Linux based desktop OS -- long term support (LTS) release. As of this writing, the latest version is 22.04 LTS (Jammy Jellyfish).
+
 - [Download Xubuntu 22.04 LTS ISO](https://cdimage.ubuntu.com/xubuntu/releases/22.04/release)
+
 
 ### Android Tools
 
-If you are using our recommended setup, you are able to install the 
-Android tools using apt.
+If you are using our recommended setup, the required Android tools can be installed using `apt`.
+
 
 ### Android operating system
 
-In this workshop we will focus on two Android distros:
+In this workshop, we will focus on two Android distros:
 
 #### [LineageOS](https://wiki.lineageos.org): 
 
-LineageOS is a fork of the discontinued 
-CyanogenMod. It has a large user base and supported 136 devices in its
-18.1 build.
-Out of the box, it is not as secure/private as CalyxOS.
-To identify which phones are supported by its latest release, go to the 
-LineageOS list of [supported devices](https://wiki.lineageos.org/devices/) 
-and then disable the "Show discontinued devices" option.
+LineageOS is a fork of the discontinued CyanogenMod. It has a large user base and supports 41 devices in its
+19 build. Out of the box, it is not as secure/private as CalyxOS. To identify which phones are supported by its latest release, go to the 
+LineageOS list of [supported devices](https://wiki.lineageos.org/devices/) and then disable the "Show discontinued devices" option.
+
 #### [CalyxOS](https://calyxos.org)
 
-CalyxOS is built on LineageOS but adds more
-interesting features. 
-[supported devices](https://calyxos.org/news/2022/02/25/device-support) is
-much smaller than LineageOS's.
+CalyxOS is built with several enhancements found in LineageOS but also adds some more interesting features. The list of [supported devices](https://calyxos.org/docs/guide/device-support/) is much smaller than that of LineageOS, but the team is looking to add [more in the future](https://calyxos.org/news/2022/02/25/device-support).
+
 
