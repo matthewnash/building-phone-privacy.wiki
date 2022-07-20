@@ -14,4 +14,4 @@ Preparing the things you gathered in the previous step.
 These steps should be reviewed and performed before the workshop, to ensure 
 you will get the most out of it.
 
-## Installing 
+## [Installing](Installing)

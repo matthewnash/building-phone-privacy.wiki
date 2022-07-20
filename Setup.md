@@ -49,8 +49,8 @@
                 ```
         1. Unplug the phone from USB
         1. On the phone, tap \[Volume Up\] or \[Volume Down\] until you see "Power Off", then press \[Power\] to turn the phone off.
-1. Download the operating system you selected to install in your phone and its required support packages. Some combinations of phones/OS require more files than others.
-    1. LineageOS for microG. We are only listing some of the phones we tested.
+1. Download the operating system you selected to install in your phone and its required support packages. Some combinations of phones/OS require more files than others. We are only listing the combinations we tested.
+    1. LineageOS for microG. 
        - [Motorola Moto G7 (River)](https://download.lineage.microg.org/river/) 
          1. Download the copy-partitions package (for "A/B slot" devices)
              - [copy-partitions-20200903_1329.zip](https://androidfilehost.com/?fid=8889791610682929240)
