@@ -26,10 +26,11 @@ You need a phone that
 <b>Phones We Tried</b>
 </summary>
 <p>
-We picked phones representing higher and lower ends.
+We picked phones representing higher, mid, and lower ends.
 <ul>
 <li> <a href ="https://wiki.lineageos.org/devices/sunfish/"><b>Google Pixel 4a (Sunfish)</b></a> - This "lower-cost" premium 2020 phone has flagship features, and is currently support by the manufacturer.
 <li> <a href ="https://wiki.lineageos.org/devices/river/"><b>Motorola Moto G7 (River)</b></a> - This mid-tier 2019 phone has some fancy features, *can* still be found new in box, and is still supported by LineageOS.
+<li> <a href ="https://wiki.lineageos.org/devices/shamu/"><b>Motorola Nexus 6 (Shamu)</b></a> - This 2014 "developer" phone is reasonably inexpensive in the used market (carrier/SIM unlocked on eBay for $60), and is still supported under LineageOS 18.1.
 </ul>
 </p>
 </details>
@@ -53,7 +54,7 @@ You need a cable to connect the phone to your laptop. Yes, we are calling it out
 Technically, you do not need virtualization to run the software required to install and configure the OS and any additional packages in your phone, but we do recommend it as: 
 
 1. It makes the installation "cleaner" - all software, aside from that used for virtualization, is installed in the virtual computer instead of your physical one. As a result, cleaning up afterward is much easier.
-1. It makes the instructions more portable; we do not need to worry about how to install, say, the required tools and drivers in Microsoft Windows vs MacOS.
+1. It makes the instructions more portable; we do not need to worry about how to install, say, the required tools and drivers in Microsoft Windows vs macOS.
 1. Most virtualization solutions allow you to share/transfer files between the physical and the virtual computers.
 
 We recommend running a [hypervisor](https://en.wikipedia.org/wiki/Hypervisor), specifically [VirtualBox](https://www.virtualbox.org/) since it is free and easily runs on Linux, Mac, and Windows. By "*recommend*", we mean it is the one we will be providing instructions for. You are welcome to use whatever you want as long as:
