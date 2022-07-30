@@ -28,9 +28,9 @@ You need a phone that
 <p>
 We picked phones representing higher, mid, and lower ends.
 <ul>
-<li> <a href ="https://wiki.lineageos.org/devices/sunfish/"><b>Google Pixel 4a (Sunfish)</b></a> - This "lower-cost" premium 2020 phone has flagship features, and is currently support by the manufacturer.
-<li> <a href ="https://wiki.lineageos.org/devices/river/"><b>Motorola Moto G7 (River)</b></a> - This mid-tier 2019 phone has some fancy features, *can* still be found new in box, and is still supported by LineageOS.
-<li> <a href ="https://wiki.lineageos.org/devices/shamu/"><b>Motorola Nexus 6 (Shamu)</b></a> - This 2014 "developer" phone is reasonably inexpensive in the used market (carrier/SIM unlocked on eBay for $60), and is still supported under LineageOS 18.1.
+<li> <a href ="https://wiki.lineageos.org/devices/sunfish/"><b>Google Pixel 4a (Sunfish)</b></a> - This "lower-cost" premium 2020 phone has flagship features, and is currently support by the manufacturer, LineageOS, and CalyxOS.
+<li> <a href ="https://wiki.lineageos.org/devices/river/"><b>Motorola Moto G7 (River)</b></a> - This mid-tier 2019 phone has some fancy features, _can_ still be found new in box, and is still supported by LineageOS.
+<li> <a href ="https://wiki.lineageos.org/devices/shamu/"><b>Motorola Nexus 6 (Shamu)</b></a> - This 2014 "developer" phone is reasonably inexpensive in the used market (carrier/SIM unlocked on eBay for $60), and is still supported under LineageOS 18.1. If you want to run the latest version of LineageOS on it, you will need to build it yourself.
 </ul>
 </p>
 </details>
@@ -50,6 +50,8 @@ You need a cable to connect the phone to your laptop. Yes, we are calling it out
 ## Software
 
 ### Virtualization of some sort
+
+**Caveat:** If you're using a new-ish "Apple silicon" MacBook... you may run into some "issues" with what we recommend here. Virtualization of `x86` and `x86_64` on `ARM` hosts, as of this writing, is not officially supported by VirtualBox. You will need to find another solution - possibly using [this _beta_ functionality](https://developer.apple.com/documentation/virtualization/running_gui_linux_in_a_virtual_machine_on_a_mac).
 
 Technically, you do not need virtualization to run the software required to install and configure the OS and any additional packages in your phone, but we do recommend it as: 
 
@@ -78,16 +80,29 @@ If you are using our recommended setup, the required Android tools can be instal
 
 ### Android operating system
 
-In this workshop, we will focus on two Android distros:
+In this workshop, we will focus on the following Android distros. 
+If you are looking for the *ultimate secure distro*, you came to the wrong
+place. Each of Android operating systems here are a compromise of features and
+have their pros and cons regarding security, privacy, and convenience.
+Choose wisely.
 
 #### [LineageOS](https://wiki.lineageos.org): 
 
-LineageOS is a fork of the discontinued CyanogenMod. It has a large user base and supports 41 devices in its
-19 build. Out of the box, it is not as secure/private as CalyxOS. To identify which phones are supported by its latest release, go to the 
-LineageOS list of [supported devices](https://wiki.lineageos.org/devices/) and then disable the "Show discontinued devices" option.
+`LineageOS` is a fork of the discontinued CyanogenMod. It has a large user base and supports 41 devices in its 19th build. Out of the box, it is not as secure/private as CalyxOS in some ways - one reason is that the bootloader is not relocked by default (and doing so can be tricky/impossible).
+
+To identify which phones are supported by its latest release, go to the list of [supported devices](https://wiki.lineageos.org/devices/) and then disable the "Show discontinued devices" option.
+
+#### [LineageOS for microG](https://wiki.lineageos.org): 
+
+`LineageOS for microG` is a fork of `LineageOS`, but with `microG` builtin. Some additional supporting apps are also included, to facilitate app installation and location services. It seems to have a decently large user base, and supports a fair number of devices in its 19 build (sorry, no easy way to get "supported devices" stats). Out of the box, it is also not as secure/private as `CalyxOS`. It is also "technically" not as secure as upstream `LineageOS`, because [signature spoofing](https://github.com/microg/GmsCore/wiki/Signature-Spoofing) must be enaled for `microG` to work. For some of the same reasons, `LineageOS for microG` is also not as secure/private as `CalyxOS` in some ways.
+
+To identify which phones are supported by its latest release, go to the list of [supported devices](https://wiki.lineageos.org/devices/) and then disable the "Show discontinued devices" option.
+
 
 #### [CalyxOS](https://calyxos.org)
 
-CalyxOS is built with several enhancements found in LineageOS but also adds some more interesting features. The list of [supported devices](https://calyxos.org/docs/guide/device-support/) is much smaller than that of LineageOS, but the team is looking to add [more in the future](https://calyxos.org/news/2022/02/25/device-support).
+`CalyxOS` is built with several enhancements found in LineageOS but also adds some more interesting features. Much like `LineageOS for microG`, it is also "technically" not as secure as `LineageOS`, due to the inclusion of microG. **Note:** There is an option to not install microG during setup - so, you _do_ have a choice.
+
+The list of [supported devices](https://calyxos.org/docs/guide/device-support/) is much smaller than that of LineageOS, but the team is looking to add [more in the future](https://calyxos.org/news/2022/02/25/device-support). 
 
 
