@@ -80,10 +80,8 @@ If you are using our recommended setup, the required Android tools can be instal
 
 ### Android operating system
 
-In this workshop, we will focus on the following Android distros. 
-If you are looking for the *ultimate secure distro*, you came to the wrong
-place. Each of Android operating systems here are a compromise of features and
-have their pros and cons regarding security, privacy, and convenience.
+In this workshop, we will focus on the following Android distros. If you are looking for the *ultimate secure distro*, you came to the wrong place. Each of the Android operating systems here represent a compromise of features and have their pros and cons regarding security, privacy, and convenience.
+
 Choose wisely.
 
 #### [LineageOS](https://wiki.lineageos.org): 
@@ -92,11 +90,11 @@ Choose wisely.
 
 To identify which phones are supported by its latest release, go to the list of [supported devices](https://wiki.lineageos.org/devices/) and then disable the "Show discontinued devices" option.
 
-#### [LineageOS for microG](https://wiki.lineageos.org): 
+#### [LineageOS for microG](https://lineage.microg.org/): 
 
 `LineageOS for microG` is a fork of `LineageOS`, but with `microG` builtin. Some additional supporting apps are also included, to facilitate app installation and location services. It seems to have a decently large user base, and supports a fair number of devices in its 19 build (sorry, no easy way to get "supported devices" stats). Out of the box, it is also not as secure/private as `CalyxOS`. It is also "technically" not as secure as upstream `LineageOS`, because [signature spoofing](https://github.com/microg/GmsCore/wiki/Signature-Spoofing) must be enaled for `microG` to work. For some of the same reasons, `LineageOS for microG` is also not as secure/private as `CalyxOS` in some ways.
 
-To identify which phones are supported by its latest release, go to the list of [supported devices](https://wiki.lineageos.org/devices/) and then disable the "Show discontinued devices" option.
+LineageOS for microG does not have a convenient "list of supported devices". To see if a device is supported, you'll have to visit the [download site](https://download.lineage.microg.org/) and browse device folders looking for recent builds (ex: [`river` showing `lineage-19.1-20220626-microG-river.zip`](https://download.lineage.microg.org/river/)).
 
 
 #### [CalyxOS](https://calyxos.org)
