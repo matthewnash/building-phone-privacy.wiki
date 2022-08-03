@@ -28,9 +28,9 @@ You need a phone that
 <p>
 We picked phones representing higher, mid, and lower ends.
 <ul>
-<li> <a href ="https://wiki.lineageos.org/devices/sunfish/"><b>Google Pixel 4a (Sunfish)</b></a> - This "lower-cost" premium 2020 phone has flagship features, and is currently support by the manufacturer, LineageOS, and CalyxOS.
-<li> <a href ="https://wiki.lineageos.org/devices/river/"><b>Motorola Moto G7 (River)</b></a> - This mid-tier 2019 phone has some fancy features, _can_ still be found new in box, and is still supported by LineageOS.
-<li> <a href ="https://wiki.lineageos.org/devices/shamu/"><b>Motorola Nexus 6 (Shamu)</b></a> - This 2014 "developer" phone is reasonably inexpensive in the used market (carrier/SIM unlocked on eBay for $60), and is still supported under LineageOS 18.1. If you want to run the latest version of LineageOS on it, you will need to build it yourself.
+<li> <a href ="https://wiki.lineageos.org/devices/sunfish/"><b>Google Pixel 4a (Sunfish)</b></a> - This "lower-cost" premium 2020 phone has flagship features, and is currently supported by the manufacturer, LineageOS, and CalyxOS.
+<li> <a href ="https://wiki.lineageos.org/devices/river/"><b>Motorola Moto G7 (River)</b></a> - This mid-tier 2019 phone has some fancy features, _can_ still be found new in box, used carrier/SIM unlocked on eBay for $60, and is still supported by LineageOS.
+<li> <a href ="https://wiki.lineageos.org/devices/shamu/"><b>Motorola Nexus 6 (Shamu)</b></a> - This 2014 "developer" phone is inexpensive (We bought one on eBay last year for $60 and now it is much cheaper) in the used market, and is still supported under LineageOS 18.1's <a href="https://download.lineageos.org/shamu">nightly builds</a>. If you want to run the latest version of LineageOS on it, you will need to build it yourself.
 </ul>
 </p>
 </details>
