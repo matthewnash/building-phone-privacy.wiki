@@ -92,14 +92,16 @@ To identify which phones are supported by its latest release, go to the list of 
 
 #### [LineageOS for microG](https://lineage.microg.org/): 
 
-`LineageOS for microG` is a fork of `LineageOS`, but with `microG` builtin. Some additional supporting apps are also included, to facilitate app installation and location services. It seems to have a decently large user base, and supports a fair number of devices in its 19th build (sorry, no easy way to get "supported devices" stats). Out of the box, it is also not as secure/private as `CalyxOS`. It is also "technically" not as secure as upstream `LineageOS`, because [signature spoofing](https://github.com/microg/GmsCore/wiki/Signature-Spoofing) must be enaled for `microG` to work. For some of the same reasons, `LineageOS for microG` is also not as secure/private as `CalyxOS` in some ways.
+`LineageOS for microG` is a fork of `LineageOS`, but with `microG` builtin. Some additional supporting apps are also included, to facilitate app installation and location services. It seems to have a decently large user base, and supports a fair number of devices in its 19th build (sorry, no easy way to get "supported devices" stats). Out of the box, it is also not as secure/private as `CalyxOS`. It is also "technically" not as secure as upstream `LineageOS`, because [signature spoofing](https://github.com/microg/GmsCore/wiki/Signature-Spoofing) must be enabled for `microG` to work. For some of the same reasons as `LineageOS`, `LineageOS for microG` is also not as secure/private as `CalyxOS` in some ways.
 
-LineageOS for microG does not have a convenient "list of supported devices". To see if a device is supported, you'll have to visit the [download site](https://download.lineage.microg.org/) and browse device folders looking for recent builds (ex: [`river` showing `lineage-19.1-20220626-microG-river.zip`](https://download.lineage.microg.org/river/)).
+`LineageOS for microG` does not have a convenient "list of supported devices". To see if a device is supported, you'll have to visit the [download site](https://download.lineage.microg.org/) and browse device folders looking for recent builds (ex: [`river` showing `lineage-19.1-20220626-microG-river.zip`](https://download.lineage.microg.org/river/)).
 
 
 #### [CalyxOS](https://calyxos.org)
 
-`CalyxOS` is built with several enhancements found in LineageOS but also adds some more interesting features. Much like `LineageOS for microG`, it is also "technically" not as secure as `LineageOS`, due to the inclusion of microG. **Note:** There is an option to not install microG during setup - so, you _do_ have a choice.
+`CalyxOS` is built with several enhancements found in LineageOS but also adds some more interesting features. Much like `LineageOS for microG`, it is also "technically" not as secure as `LineageOS`, due to the inclusion of microG.
+
+**Note:** There is an option to _not_ install microG during setup - so, you _do_ have a choice.
 
 The list of [supported devices](https://calyxos.org/docs/guide/device-support/) is much smaller than that of LineageOS, but the team is looking to add [more in the future](https://calyxos.org/news/2022/02/25/device-support). 
 
