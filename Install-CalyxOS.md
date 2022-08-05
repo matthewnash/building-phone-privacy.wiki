@@ -18,7 +18,7 @@ echo "5367712159b76e06bdca04f9feafc6391e26ffbc197ef7d2f686ced15941874e device-fl
 ```
 
 The resulting output should be:
-`sunfish-factory-22307002.zip: OK`
+`device-flasher.linux: OK`
 
 #### Download Your Device's "Factory" CalyxOS Image
 This is an important step, as a particular image is only designed to work with a specific device. Attempting to flash the wrong image can "brick" (destroy) your phone.
