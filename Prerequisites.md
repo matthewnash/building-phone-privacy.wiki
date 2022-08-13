@@ -28,9 +28,9 @@ You need a phone that
 <p>
 We picked phones representing higher, mid, and lower ends.
 <ul>
-<li> <a href ="https://wiki.lineageos.org/devices/sunfish/"><b>Google Pixel 4a (Sunfish)</b></a> - This "lower-cost" premium 2020 phone has flagship features, and is currently supported by the manufacturer, LineageOS, and CalyxOS.
-<li> <a href ="https://wiki.lineageos.org/devices/river/"><b>Motorola Moto G7 (River)</b></a> - This mid-tier 2019 phone has some fancy features, _can_ still be found new in box, used carrier/SIM unlocked on eBay for $60, and is still supported by LineageOS.
-<li> <a href ="https://wiki.lineageos.org/devices/shamu/"><b>Motorola Nexus 6 (Shamu)</b></a> - This 2014 "developer" phone is inexpensive (We bought one on eBay last year for $60 and now it is much cheaper) in the used market, and is still supported under LineageOS 18.1's <a href="https://download.lineageos.org/shamu">nightly builds</a>. If you want to run the latest version of LineageOS on it, you will need to build it yourself.
+<li> <a href ="https://wiki.lineageos.org/devices/sunfish/"><b>Google Pixel 4a (Sunfish)</b></a> - This "lower-cost" premium 2020 phone has flagship features, and is currently supported by the manufacturer, `LineageOS`, `LineageOS for microG`, and `CalyxOS`.
+<li> <a href ="https://wiki.lineageos.org/devices/river/"><b>Motorola Moto G7 (River)</b></a> - This mid-tier 2019 phone has some fancy features, _can_ still be found new in box, used carrier/SIM unlocked on eBay for $60, and is still supported by `LineageOS` and `LineageOS for microG`.
+<li> <a href ="https://wiki.lineageos.org/devices/shamu/"><b>Motorola Nexus 6 (Shamu)</b></a> - This 2014 "developer" phone is inexpensive (We bought one on eBay last year for $60 and now it is much cheaper) in the used market, and is still supported under `LineageOS`'s 18.1 <a href="https://download.lineageos.org/shamu">nightly builds</a>. If you want to run the latest version of `LineageOS` on it, you will need to build it yourself.
 </ul>
 </p>
 </details>
@@ -86,7 +86,7 @@ Choose wisely.
 
 #### [LineageOS](https://wiki.lineageos.org): 
 
-`LineageOS` is a fork of the discontinued CyanogenMod. It has a large user base and supports 41 devices in its 19th build. Out of the box, it is not as secure/private as CalyxOS in some ways - one reason is that the bootloader is not relocked by default (and doing so can be tricky/impossible).
+`LineageOS` is a fork of the discontinued CyanogenMod. It has a large user base and supports 41 devices in its 19th build. Out of the box, it is not as secure/private as `CalyxOS` in some ways - one reason is that the bootloader is not re-locked by default (and doing so can be tricky/impossible).
 
 To identify which phones are supported by its latest release, go to the list of [supported devices](https://wiki.lineageos.org/devices/) and then disable the "Show discontinued devices" option.
 
@@ -99,10 +99,10 @@ To identify which phones are supported by its latest release, go to the list of 
 
 #### [CalyxOS](https://calyxos.org)
 
-`CalyxOS` is built with several enhancements found in LineageOS but also adds some more interesting features. Much like `LineageOS for microG`, it is also "technically" not as secure as `LineageOS`, due to the inclusion of microG.
+`CalyxOS` is built with several enhancements found in `LineageOS` but also adds some more interesting features. Much like `LineageOS for microG`, it is also "technically" not as secure as `LineageOS`, due to the inclusion of `microG`.
 
-**Note:** There is an option to _not_ install microG during setup - so, you _do_ have a choice.
+**Note:** There is an option to _not_ install `microG` during setup - so, you _do_ have a choice.
 
-The list of [supported devices](https://calyxos.org/docs/guide/device-support/) is much smaller than that of LineageOS, but the team is looking to add [more in the future](https://calyxos.org/news/2022/02/25/device-support). 
+The list of [supported devices](https://calyxos.org/docs/guide/device-support/) is much smaller than that of `LineageOS`, but the team is looking to add [more in the future](https://calyxos.org/news/2022/02/25/device-support). 
 
 
