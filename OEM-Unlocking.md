@@ -10,12 +10,13 @@ That requires finding the power button. Sometimes it is on the top, other times 
 
 ### Enable Developer Options
 Navigate to `Settings -> About Phone`, then scroll down to "Build number" and tap it seven (7) times... or just keep tapping maniacally until you see a toast saying `You are now a developer!`.
-  <p align="center">
-    <img src="Images/finally-oem-unlocked.jpg" alt='Screen capture showing "you are now a developer" message'/>
-  </p>
+
 As you get closer to the magic number, you will see a message counting down how many "steps" (taps) are left to reach developer-dom.
   <p align="center">
     <img src="Images/almost-oem-unlocked.jpg" alt='Screen capture showing "you are now 4 steps away from being a developer" message'/>
+  </p>
+  <p align="center">
+    <img src="Images/finally-oem-unlocked.jpg" alt='Screen capture showing "you are now a developer" message'/>
   </p>
 
 ### Enable USB debugging
