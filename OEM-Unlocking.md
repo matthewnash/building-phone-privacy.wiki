@@ -13,10 +13,10 @@ Navigate to `Settings -> About Phone`, then scroll down to "Build number" and ta
 
 As you get closer to the magic number, you will see a message counting down how many "steps" (taps) are left to reach developer-dom.
   <p align="center">
-    <img src="Images/almost-oem-unlocked.jpg" alt='Screen capture showing "you are now 4 steps away from being a developer" message'/>
+    <img src="Images/almost-developer.jpg" alt='Screen capture showing "you are now 4 steps away from being a developer" message'/>
   </p>
   <p align="center">
-    <img src="Images/finally-oem-unlocked.jpg" alt='Screen capture showing "you are now a developer" message'/>
+    <img src="Images/finally-developer.jpg" alt='Screen capture showing "you are now a developer" message'/>
   </p>
 
 ### Enable USB debugging
