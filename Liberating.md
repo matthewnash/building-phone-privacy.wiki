@@ -21,10 +21,10 @@ While not really "liberating", these steps are necessary if you plan to actually
 
 ### [Installing CalyxOS](Install-CalyxOS)
 
-Here we detail the (relatively simple) process of installing CalyxOS on your phone of choice. This guide focuses on the `Google Pixel 4a` (codename `sunfish`) for the simple scientific reason that was the phone we had at hand.
+Here we detail the (relatively simple) process of installing `CalyxOS` on your phone of choice. This guide focuses on the `Google Pixel 4a` (codename `sunfish`) for the simple scientific reason that was the phone we had at hand.
 
 ### [Installing LineageOS for microG](Install-LineageOS-mG)
 
-If your phone is not officially supported by CalyxOS, you may be able to achieve _similar_ functionality (some features are unavailable or accomplished in a less elegant manner) using LineageOS for microG. This special build of LineageOS has microG built in. This guide focuses on the `Motorola Moto G7` (codename `river`).
+If your phone is not officially supported by `CalyxOS`, you may be able to achieve _similar_ functionality (some features are unavailable or accomplished in a less elegant manner) using `LineageOS for microG`. This special build of `LineageOS` has `microG` built in. This guide focuses on the `Motorola Moto G7` (codename `river`).
 
 
